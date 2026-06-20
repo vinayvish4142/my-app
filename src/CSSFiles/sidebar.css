@@ -1,0 +1,60 @@
+.sidebar {
+  background-color: rgb(0, 7, 61);
+  color: white;
+  height: 100vh;
+}
+
+.routes {
+  color: white;
+}
+
+.top_section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px;
+}
+
+.logo {
+  font-size: 20px;
+  line-height: 0;
+  margin-top: 10px;
+}
+
+.bars {
+  font-size: 20px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  padding: 10px;
+  height: 30px;
+}
+
+.search input {
+  border: none;
+  margin-left: 10px;
+  border-radius: 5px;
+  background-color: aliceblue;
+
+}
+
+.nav-link {
+  display: flex;
+  gap: 10px;
+  color: white;
+  padding: 5px 10px;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+}
+
+.nav-link:hover {
+  border-right: 4px solid white;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+  background: rgb(45, 51, 89);
+}
+
+.link-text {
+  white-space: nowrap;
+}
